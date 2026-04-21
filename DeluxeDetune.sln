@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio Version 18
+
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DeluxeDetune - Standalone Plugin", "DeluxeDetune_StandalonePlugin.vcxproj", "{4FB52C6A-C598-1B23-69FA-EF70DDF15380}"
+	ProjectSection(ProjectDependencies) = postProject
+		{23FDED16-5701-F34D-6A2F-9715C258999D} = {23FDED16-5701-F34D-6A2F-9715C258999D}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DeluxeDetune - VST3", "DeluxeDetune_VST3.vcxproj", "{87AA4B6D-3C44-7BF2-79CF-0A15702CD814}"
+	ProjectSection(ProjectDependencies) = postProject
+		{23FDED16-5701-F34D-6A2F-9715C258999D} = {23FDED16-5701-F34D-6A2F-9715C258999D}
+		{5237CE8C-E506-EDEF-D818-62CB770B41B3} = {5237CE8C-E506-EDEF-D818-62CB770B41B3}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DeluxeDetune - Shared Code", "DeluxeDetune_SharedCode.vcxproj", "{23FDED16-5701-F34D-6A2F-9715C258999D}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DeluxeDetune - VST3 Manifest Helper", "DeluxeDetune_VST3ManifestHelper.vcxproj", "{5237CE8C-E506-EDEF-D818-62CB770B41B3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{87AA4B6D-3C44-7BF2-79CF-0A15702CD814}.Debug|x64.ActiveCfg = Debug|x64
+		{87AA4B6D-3C44-7BF2-79CF-0A15702CD814}.Debug|x64.Build.0 = Debug|x64
+		{87AA4B6D-3C44-7BF2-79CF-0A15702CD814}.Release|x64.ActiveCfg = Release|x64
+		{87AA4B6D-3C44-7BF2-79CF-0A15702CD814}.Release|x64.Build.0 = Release|x64
+		{4FB52C6A-C598-1B23-69FA-EF70DDF15380}.Debug|x64.ActiveCfg = Debug|x64
+		{4FB52C6A-C598-1B23-69FA-EF70DDF15380}.Debug|x64.Build.0 = Debug|x64
+		{4FB52C6A-C598-1B23-69FA-EF70DDF15380}.Release|x64.ActiveCfg = Release|x64
+		{4FB52C6A-C598-1B23-69FA-EF70DDF15380}.Release|x64.Build.0 = Release|x64
+		{23FDED16-5701-F34D-6A2F-9715C258999D}.Debug|x64.ActiveCfg = Debug|x64
+		{23FDED16-5701-F34D-6A2F-9715C258999D}.Debug|x64.Build.0 = Debug|x64
+		{23FDED16-5701-F34D-6A2F-9715C258999D}.Release|x64.ActiveCfg = Release|x64
+		{23FDED16-5701-F34D-6A2F-9715C258999D}.Release|x64.Build.0 = Release|x64
+		{5237CE8C-E506-EDEF-D818-62CB770B41B3}.Debug|x64.ActiveCfg = Debug|x64
+		{5237CE8C-E506-EDEF-D818-62CB770B41B3}.Debug|x64.Build.0 = Debug|x64
+		{5237CE8C-E506-EDEF-D818-62CB770B41B3}.Release|x64.ActiveCfg = Release|x64
+		{5237CE8C-E506-EDEF-D818-62CB770B41B3}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
